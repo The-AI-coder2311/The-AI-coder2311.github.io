@@ -3,107 +3,118 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Neil A: post-quantum crypto, ML and hardware projects</title>
-<meta name="description" content="Projects by Neil A, a Bay Area student: post-quantum cryptography on a microcontroller, medical imaging research, and custom electronics.">
-<meta name="theme-color" content="#0b5a41">
+<title>Neil A: about me and my projects</title>
+<meta name="description" content="Neil A is a Bay Area student who builds AI models, custom electronics and software, and trains in martial arts.">
+<meta name="theme-color" content="#d5ecdf">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{--mask:#0b5a41;--deep:#073d2c;--gold:#e3b04b;--silk:#f4f8f6;--ink:#10231c;--soft:#4c6159;--line:#c9d6d0}
+:root{--mint:#d5ecdf;--green:#0b5a41;--deep:#073d2c;--gold:#f0bd52;--sky:#bcd9f5;--pink:#f5c6cf;--ink:#0d2a20;--ease:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;margin:0}
-body{font:400 1.0625rem/1.6 Archivo,Arial,sans-serif;color:var(--ink);background:#fff}
+html{scroll-behavior:smooth;scroll-padding-top:6rem;interpolate-size:allow-keywords}
+body{font:400 1.0625rem/1.6 Archivo,Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
 a{color:inherit;text-underline-offset:.2em}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
-header{background:var(--mask);color:var(--silk);padding-bottom:4rem}
-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem;padding:1.5rem 0}
-nav strong{font-stretch:115%}
-nav div{display:flex;gap:1.5rem}
-h1{font-size:clamp(2.6rem,8vw,5.75rem);line-height:1;font-weight:750;font-stretch:112%;letter-spacing:-.025em;max-width:12ch;margin:clamp(2.5rem,7vw,5rem) 0 1.5rem;text-wrap:balance}
-.lead{font-size:1.2rem;max-width:36rem}
-.profile{margin-top:3.5rem}
-.profile h2{font-size:1.2rem;font-weight:650}
-.ops{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
-.ops button{font:inherit;color:inherit;background:none;border:1px solid var(--silk);padding:.5rem 1rem;min-height:44px;cursor:pointer}
-.ops button[aria-pressed=true]{background:var(--silk);color:var(--deep);font-weight:650}
-.bar{display:flex;height:5.5rem;gap:2px}
-.bar span{min-width:0;transition:flex-grow .35s}
-.key{list-style:none;padding:0;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(14.5rem,1fr));gap:.35rem 2rem}
-.key li{display:flex;gap:.6rem;align-items:center}
-.key i{width:.9rem;height:.9rem;flex:none}
-.key b{margin-left:auto;font-variant-numeric:tabular-nums}
-.note{font-size:.95rem;max-width:42rem;margin-top:1rem}
-main section{padding:4.5rem 0 0}
-main h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1;font-weight:700;font-stretch:108%;letter-spacing:-.015em;margin-bottom:1.25rem}
-main p{max-width:42rem}
-main p+p{margin-top:1rem}
-.big{display:grid;grid-template-columns:3fr 2fr;gap:3rem;align-items:start}
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
-caption{text-align:left;font-weight:650;padding-bottom:.5rem}
-th,td{text-align:left;padding:.65rem 0;border-top:1px solid var(--line);font-weight:400}
-td{text-align:right}
-tr:last-child>*{font-weight:700;border-bottom:1px solid var(--line)}
-.list{list-style:none;padding:0}
-.list li{display:grid;grid-template-columns:14rem 1fr;gap:.25rem 2rem;padding:1.5rem 0;border-top:1px solid var(--line)}
-.list h3{font-size:1.2rem;font-weight:650;line-height:1.3}
-.soft{color:var(--soft)}
-footer{margin-top:5rem;background:var(--deep);color:var(--silk);padding:3rem 0}
-@media(max-width:44rem){.big,.list li{grid-template-columns:1fr}.big{gap:2rem}main section{padding-top:3.5rem}}
-@media(prefers-reduced-motion:reduce){.bar span{transition:none}}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:74rem;margin:0 auto;padding:0 1.5rem}
+nav{position:fixed;z-index:9;top:1rem;left:50%;transform:translateX(-50%);display:flex;gap:.25rem;padding:.35rem;background:#fff;border-radius:99px;box-shadow:0 .5rem 2rem #073d2c26}
+nav a{padding:.55rem 1.1rem;border-radius:99px;text-decoration:none;font-weight:600;transition:background .4s var(--ease)}
+nav a:hover{background:var(--mint)}
+h1,h2,h3{font-stretch:110%;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+.hero{background:var(--mint);position:relative;overflow:hidden}
+.hero .wrap{min-height:min(92svh,54rem);display:flex;flex-direction:column;justify-content:center;padding-top:7rem;padding-bottom:clamp(6rem,14vw,12rem);position:relative;z-index:1}
+h1{font-size:clamp(3.4rem,12vw,9.5rem);font-weight:780;line-height:.95}
+.hero p{font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.5;max-width:31rem;margin-top:1.75rem;text-wrap:pretty}
+.traces{position:absolute;right:0;top:0;height:100%;width:56%;fill:none;stroke-width:26;stroke-linecap:round}
+.traces path{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.2s var(--ease) both}
+.traces path:nth-child(2){animation-delay:.15s}.traces path:nth-child(3){animation-delay:.3s}.traces path:nth-child(4){animation-delay:.45s}
+@keyframes draw{from{stroke-dashoffset:1}}
+.curve{display:block;width:100%;height:clamp(4rem,11vw,10rem)}
+.over{position:absolute;bottom:-1px;left:0}
+.about{background:var(--green);color:#f4faf7;padding:2rem 0 5rem}
+h2{font-size:clamp(2.3rem,6vw,4.5rem);font-weight:750}
+.story{display:grid;grid-template-columns:1fr 1.15fr;gap:2rem 4rem}
+.story p{font-size:1.2rem;max-width:36rem}
+.story p+p{margin-top:1.1rem}
+.facts{list-style:none;padding:0;margin-top:4rem;display:grid;grid-template-columns:1.25fr 1fr 1fr 1.25fr;gap:1rem;color:var(--ink)}
+.facts li{min-height:13rem;padding:1.75rem;display:flex;flex-direction:column;justify-content:center;transition:border-radius .8s var(--ease)}
+.facts b{font-size:1.5rem;line-height:1.1;font-stretch:108%;margin-bottom:.4rem}
+.facts li:nth-child(1){background:var(--gold);border-radius:7rem 2.5rem 7rem 2.5rem;padding-left:2.75rem}
+.facts li:nth-child(2){background:var(--sky);border-radius:2.5rem 6rem 2.5rem 2.5rem}
+.facts li:nth-child(3){background:var(--pink);border-radius:2.5rem 2.5rem 2.5rem 6rem;padding-left:2.25rem}
+.facts li:nth-child(4){background:var(--mint);border-radius:2.5rem 7rem 2.5rem 7rem;padding-left:2.75rem}
+.facts li:hover{border-radius:3.5rem}
+.projects{padding:3rem 0 6rem}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:1.25rem;margin-top:2.75rem;align-items:stretch}
+.tile{padding:clamp(1.6rem,3vw,2.5rem);border-radius:2.75rem;grid-column:span 3}
+.tile h3{font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:700;margin-bottom:.8rem}
+.tiles:has(details[open]){align-items:start}
+.a{background:var(--mint);border-radius:2.75rem 7rem 2.75rem 2.75rem}.b{background:var(--sky);border-radius:2.75rem 2.75rem 7rem 2.75rem}.c{background:var(--gold)}.d{background:var(--pink)}.c{border-radius:2.75rem 2.75rem 2.75rem 7rem}.e{background:#e9eff3}.f{background:var(--green);color:#f4faf7;border-radius:2.75rem 2.75rem 7rem 2.75rem}
+.bar{display:flex;height:3rem;border-radius:99px;overflow:hidden;margin:1.5rem 0 .5rem;background:#fff}
+.bar i{width:34.8%;background:var(--green)}
+.small{font-size:.98rem}
+details{margin-top:1.1rem}
+summary{cursor:pointer;font-weight:650;display:inline-block;padding:.6rem 1.2rem;background:#fff;border-radius:99px;list-style:none}
+summary::-webkit-details-marker{display:none}
+details p{margin-top:1rem}
+details::details-content{height:0;overflow:clip;transition:height .6s var(--ease),content-visibility .6s allow-discrete}
+details[open]::details-content{height:auto}
+.end{background:var(--deep);color:#f4faf7;padding:1rem 0 5rem}
+.end a.go{display:inline-block;margin-top:1.75rem;padding:1rem 2rem;border-radius:99px;background:var(--gold);color:var(--ink);font-weight:650;text-decoration:none;transition:background .4s var(--ease)}
+.end a.go:hover{background:#fff}
+.end :focus-visible,.about :focus-visible{outline-color:#fff}
+@media(max-width:58rem){.facts{grid-template-columns:1fr 1fr}}
+@media(max-width:46rem){.story{grid-template-columns:1fr}.tile{grid-column:span 6}.traces{width:100%;height:auto;aspect-ratio:1;transform:rotate(-90deg)}.hero .wrap{justify-content:flex-end;min-height:max(94svh,calc(100vw + 20rem))}}
+@media(max-width:30rem){.facts{grid-template-columns:1fr}.facts li{min-height:9rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::details-content{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<nav aria-label="Main"><strong>Neil A</strong><div><a href="#mlkem">ML-KEM</a><a href="#projects">Projects</a><a href="#about">About</a></div></nav>
-<h1>Hard math on small chips.</h1>
-<p class="lead">I'm a student in the Bay Area working on post-quantum cryptography for microcontrollers, medical imaging models and custom electronics.</p>
-<div class="profile">
-<h2 id="ph">Where an ESP32 spends its time running ML-KEM-768</h2>
-<div class="ops" role="group" aria-label="Operation"><button data-op="keygen" aria-pressed="false">Make a key</button><button data-op="encaps" aria-pressed="false">Lock a secret</button><button data-op="decaps" aria-pressed="true">Unlock it</button></div>
-<div class="bar" id="bar" aria-hidden="true"></div>
-<ul class="key" id="key" aria-live="polite"></ul>
-<p class="note"><span id="tot">2,446,471 cycles, or 10.2 ms at 240 MHz.</span> Measured on my board before any optimization, averaged over 20 runs. Percentages are rounded.</p>
-</div>
-</div></header>
-<main class="wrap">
-<section id="mlkem"><h2>Faster post-quantum key exchange on an ESP32</h2>
-<div class="big"><div>
-<p>ML-KEM is the key exchange NIST standardized to replace methods a large quantum computer could break. I'm making it run faster on the original ESP32, a cheap dual-core chip with no SHA-3 hardware.</p>
-<p>About two thirds of the work is one function, Keccak, so the speedup comes mainly from assembly versions of Keccak and the number-theoretic transform, plus a split that hands public data to the second core while secret data stays on the first.</p>
-<p>Every version has to pass the official known-answer tests. Timing tests check for leaks, with controls to catch mistakes in the test itself. They have used one secret key so far, so testing across many keys is next.</p>
-<p class="soft">I set the plan, rules and tests, and run the board. Much of the optimization code was written by Claude Code working to that plan. The project builds on the open-source mlkem-native library.</p>
-</div>
-<table><caption>Unlocking a secret, ML-KEM-768</caption>
-<tr><th scope="row">Portable C reference</th><td>9.9 ms</td></tr>
-<tr><th scope="row">Optimized, two cores</th><td>about 3.4 ms</td></tr>
-<tr><th scope="row">Speedup</th><td>2.87×</td></tr>
-</table></div>
-<p class="note soft">About 1.35× of that speedup comes from a better compiler setting. The rest is the assembly and the two-core design.</p>
-</section>
-<section id="projects"><h2>Other projects</h2>
-<ul class="list">
-<li><h3>Chest X-ray research</h3><p>Does averaging the weights of several trained models make a chest X-ray classifier hold up better on images from a hospital it has never seen? I'm retraining from scratch in PyTorch to test that for the 2027 Alameda County science fair. This is research, not a diagnostic tool.</p></li>
-<li><h3>Go-kart electronics</h3><p>A custom circuit board built around an ESP32-S3 that reads acceleration, distance and temperature sensors and shows them on a small screen.</p></li>
-<li><h3>Melodique</h3><p>A desktop music player in Python with media keys, a mini player and a companion server, so an ESP32 touchscreen can act as a remote.</p></li>
-<li><h3><a href="https://github.com/The-AI-coder2311/JARVIS">JARVIS</a></h3><p>A desktop assistant that runs on a local language model, opens apps and remembers things between sessions.</p></li>
-<li><h3>Trading backtester</h3><p>A Python tool that tests SuperTrend and RSI strategies against simply buying and holding, with and without fees.</p></li>
-</ul></section>
-<section id="about"><h2>About me</h2>
-<p>I learn by building, usually somewhere between software and hardware. Several of my projects run on a home server I set up myself.</p>
-<p>Away from the keyboard, I'm a second-degree black belt working toward my third. I've done three years of debate, compete in DECA, and edit videos for a YouTube channel with about 1,000 subscribers.</p>
-</section>
+<nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+<svg class="traces" viewBox="0 0 600 700" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+<path pathLength="1" stroke="#0b5a41" d="M640 60C420 60 470 250 330 250S190 420 300 470S480 560 440 740"/>
+<path pathLength="1" stroke="#f0bd52" d="M640 120C480 120 520 310 390 310S260 400 350 430S540 530 500 740"/>
+<path pathLength="1" stroke="#7fb2e5" d="M640 180C560 180 590 350 500 350S400 430 465 475S585 610 560 740"/>
+<path pathLength="1" stroke="#ec9aaa" d="M640 0C360 0 420 190 270 190S120 440 250 510S420 590 380 740"/>
+</svg>
+<div class="wrap"><h1>Hi, I'm<br>Neil.</h1><p>I'm a student in the Bay Area. I like taking on things I don't understand yet and building until I do.</p></div>
+<svg class="curve over" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path data-curve data-under fill="#0b5a41" d="M0 11H100V2Q50 16 0 2Z"/></svg>
+</header>
+<main>
+<section class="about" id="about"><div class="wrap">
+<div class="story"><h2>About me</h2><div>
+<p>I started building with code and AI in 2024, and I've ended up somewhere between software and hardware. One week I'm training a model, the next I'm designing a circuit board.</p>
+<p>I pick projects for what they'll teach me. That has taken me into medical imaging, cryptography, music software and go-karts, and it's why there's a server running in my house.</p>
+<p>Away from the keyboard, I train in martial arts, compete in DECA and edit videos.</p></div></div>
+<ul class="facts">
+<li><b>Second-degree black belt</b>Working toward my third</li>
+<li><b>Debate</b>Three years of it</li>
+<li><b>YouTube</b>About 1,000 people subscribe to my edits</li>
+<li><b>Home server</b>I set it up myself, and it runs my bots, notes and music</li>
+</ul></div></section>
+<div style="background:#fff"><svg class="curve" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path data-curve fill="#0b5a41" d="M0 0H100V2Q50 16 0 2Z"/></svg></div>
+<section class="projects" id="projects"><div class="wrap"><h2>Things I'm building</h2>
+<div class="tiles">
+<article class="tile a"><h3>Chest X-ray research</h3><p>Does averaging several trained models make a chest X-ray classifier hold up better on images from a hospital it has never seen? I'm testing that in PyTorch for the 2027 Alameda County science fair. It's research, not a diagnostic tool.</p></article>
+<article class="tile b"><h3>Post-quantum crypto on a tiny chip</h3><p>I'm speeding up ML-KEM, a key exchange designed to resist quantum computers, on an ESP32 microcontroller.</p>
+<div class="bar" aria-hidden="true"><i></i></div><p class="small">Unlocking a secret now takes about 3.4 ms, down from 9.9 ms.</p>
+<details><summary>How it works</summary><p class="small">The speedup is 2.87× for ML-KEM-768. About 1.35× comes from a better compiler setting. The rest comes from assembly routines and a two-core design that sends only public data to the second core.</p><p class="small">Each version must pass the official known-answer tests. Timing tests have used one secret key so far, so testing many keys is next.</p><p class="small">I set the plan, rules and tests, and run the board. Claude Code wrote much of the optimization code. It builds on the open-source mlkem-native library.</p></details></article>
+<article class="tile c"><h3>Go-kart electronics</h3><p>A custom ESP32-S3 circuit board that reads motion, distance and temperature, then shows them on a small screen.</p></article>
+<article class="tile d"><h3>Melodique</h3><p>My own desktop music player, with a mini player and an ESP32 touchscreen remote.</p></article>
+<article class="tile e"><h3><a href="https://github.com/The-AI-coder2311/JARVIS">JARVIS</a></h3><p>A desktop assistant that runs on a local AI model, opens apps and remembers things between sessions.</p></article>
+<article class="tile f"><h3>Trading backtester</h3><p>A Python tool that tests SuperTrend and RSI strategies against simply buying and holding, with and without fees.</p></article>
+</div></div></section>
 </main>
-<footer><div class="wrap"><p>Find my code on <a href="https://github.com/The-AI-coder2311">GitHub</a>.</p></div></footer>
+<div style="background:#073d2c"><svg class="curve" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path data-curve fill="#fff" d="M0 0H100V2Q50 16 0 2Z"/></svg></div>
+<footer class="end" id="contact"><div class="wrap"><h2>See what I'm working on</h2><a class="go" href="https://github.com/The-AI-coder2311">Visit my GitHub</a></div></footer>
 <script>
-const names=["Keccak hashing","Inverse NTT","NTT","Polynomial multiply","Hash input and output","Matrix sampling","Noise sampling","Everything else"];
-const colors=["#e3b04b","#f4f8f6","#a9d8c3","#6fb79a","#c98a5a","#8fb4d9","#d9a5b3","#3f8a6d"];
-const ops={keygen:[1874282,[71.6,0,8.6,3.7,2.3,2.2,1.1,10.6]],encaps:[2027926,[65.6,11.1,4,4.4,2.2,2,1.2,9.5]],decaps:[2446471,[65.5,11.5,6.6,4.7,2.3,1.6,1,6.7]]};
-const bar=document.getElementById("bar"),key=document.getElementById("key"),btns=document.querySelectorAll("[data-op]");
-names.forEach((n,i)=>{const s=document.createElement("span");s.style.background=colors[i];bar.append(s);
-const l=document.createElement("li");l.innerHTML=`<i style="background:${colors[i]}"></i>${n}<b></b>`;key.append(l)});
-function show(op){const [c,p]=ops[op];p.forEach((v,i)=>{bar.children[i].style.flex=`${v} 1 0`;key.children[i].querySelector("b").textContent=v.toFixed(1)+"%"});
-document.getElementById("tot").textContent=`${c.toLocaleString("en-US")} cycles, or ${(c/240000).toFixed(1)} ms at 240 MHz.`;
-btns.forEach(b=>b.setAttribute("aria-pressed",b.dataset.op===op))}
-btns.forEach(b=>b.onclick=()=>show(b.dataset.op));show("decaps");
+// Section curves deepen and flatten as they move through the screen.
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+const curves=[...document.querySelectorAll("[data-curve]")];let shown=curves.map(()=>16),busy=false;
+const tick=()=>{let moving=false;curves.forEach((p,i)=>{const r=p.ownerSVGElement.getBoundingClientRect();
+const t=Math.min(1,Math.max(0,r.top/innerHeight)),goal=3+t*15;shown[i]+=(goal-shown[i])*.12;
+if(Math.abs(goal-shown[i])>.02)moving=true;p.setAttribute("d",`M0 ${"under" in p.dataset?11:0}H100V2Q50 ${shown[i].toFixed(2)} 0 2Z`)});
+busy=moving;if(moving)requestAnimationFrame(tick)};
+const go=()=>{if(!busy){busy=true;requestAnimationFrame(tick)}};addEventListener("scroll",go,{passive:true});addEventListener("resize",go);go()}
 </script>
 </body></html>
