@@ -68,6 +68,8 @@ h1{font-size:clamp(1.8rem,3.6vw,3.2rem);font-weight:600;letter-spacing:-.025em}
 .d h2{font-size:clamp(1.35rem,1.9vw,1.65rem);font-weight:620}
 .lead{font-size:clamp(1.1rem,1.5vw,1.3rem)}
 @media(min-width:50rem){.home .half{grid-column:1/7}.home .rest{grid-column:7/-1}}
+.grp{margin:0;border-top:1px solid var(--edge)}.grp:first-of-type{margin-top:1.25rem}.grp>summary{text-decoration:none;font-weight:650;padding:.85rem 0}
+.rules{margin:0 0 1.25rem}.rules>div+div{margin-top:.9rem}.rules dt{font-weight:600}.rules dd{margin:.1rem 0 0}
 .proj{display:grid;gap:1.75rem 3rem}.proj .lead{margin-top:.6rem}.proj a.more{display:inline-block;margin-top:1.25rem;font-weight:650}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));margin:0}
 .facts>div{padding:.25rem 1.25rem;border-left:1px solid var(--edge)}
